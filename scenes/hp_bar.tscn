@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dade1yfumlcti"]
+
+[ext_resource type="Script" uid="uid://cqflqxxlji67x" path="res://scripts/hp_bar.gd" id="1_l6ww1"]
+[ext_resource type="PackedScene" uid="uid://dfay5wgkltax" path="res://scenes/heart.tscn" id="2_l6ww1"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=2023008056]
+script = ExtResource("1_l6ww1")
+heart_scene = ExtResource("2_l6ww1")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1737562170]
+offset_left = 21.0
+offset_top = 26.0
+offset_right = 133.0
+offset_bottom = 65.0
+size_flags_horizontal = 3
+
+[node name="end" type="Panel" parent="." unique_id=424081790]
+offset_right = 1180.0
+offset_bottom = 661.0
+
+[node name="Label" type="Label" parent="end" unique_id=346248815]
+layout_mode = 1
+offset_left = 334.0
+offset_top = 195.0
+offset_right = 793.0
+offset_bottom = 402.0
+theme_override_font_sizes/font_size = 48
+text = "Oh no! You died :(
+
+Restart to try again!"

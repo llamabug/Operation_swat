@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://inc45cm33nai"]
+
+[ext_resource type="Script" uid="uid://wy384t505aq" path="res://scenes/hp_bar_enemy.gd" id="1_1lwjb"]
+[ext_resource type="PackedScene" uid="uid://ux6q660dkxd3" path="res://scenes/bar.tscn" id="2_es0ot"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=2023008056]
+script = ExtResource("1_1lwjb")
+heart_scene = ExtResource("2_es0ot")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1737562170]
+offset_left = 255.0
+offset_top = 36.0
+offset_right = 1113.0
+offset_bottom = 609.0
+size_flags_horizontal = 3
+theme_override_constants/separation = 0
+alignment = 2
+
+[node name="end" type="Panel" parent="." unique_id=893406233]
+offset_right = 1180.0
+offset_bottom = 661.0
+
+[node name="Label" type="Label" parent="end" unique_id=1235427808]
+layout_mode = 1
+offset_left = 255.0
+offset_top = 233.0
+offset_right = 893.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 48
+text = "Congratulations! You won :)
+
+Restart to play again!"

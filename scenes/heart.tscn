@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dfay5wgkltax"]
+
+[ext_resource type="Texture2D" uid="uid://dmoq435mu8ve3" path="res://assets/heart.png" id="1_v30as"]
+
+[node name="Heart" type="TextureRect" unique_id=674738146]
+size_flags_horizontal = 3
+texture = ExtResource("1_v30as")
+stretch_mode = 4

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b60ybfis2fuex"]
+
+[ext_resource type="Script" uid="uid://bsc8u68ejv3qn" path="res://scripts/bullet.gd" id="1_y25gk"]
+[ext_resource type="Texture2D" uid="uid://3xrbdwpkq2tu" path="res://assets/Title Bullets Ammo Pixel Art Pack (10).png" id="2_y25gk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ghuv8"]
+size = Vector2(8.75, 4)
+
+[node name="Bullet" type="Node2D" unique_id=233237140]
+script = ExtResource("1_y25gk")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=1343721195]
+scale = Vector2(0.25, 0.25)
+rect = Rect2(-52, -52, 108, 100)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=18795638]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_y25gk")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1613949426]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1415007805]
+shape = SubResource("RectangleShape2D_ghuv8")
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
